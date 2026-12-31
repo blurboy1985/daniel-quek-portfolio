@@ -2,7 +2,7 @@
 
 Live at **[danielquek.com](https://danielquek.com)**.
 
-A personal portfolio about data platforms, applied AI, automation and side projects. The site uses a three.js opening, JavaScript scroll animations and a light theme with a dark-mode toggle, plus a video section with the F4 reunion video and Ren & Hana YouTube Shorts. Views expressed are personal.
+A Singapore portfolio featuring four selected projects, AI films and public contact links.
 
 ## Source
 
@@ -16,7 +16,7 @@ A personal portfolio about data platforms, applied AI, automation and side proje
 - `assets/pathfolio-demo.jpg` — screenshot of the Pathfolio demo's employer view (Shipmas with CodexSG hackathon, 3rd place), used on its card.
 - `build_site.py` — creates the standalone page and copies images into `site/dist/`.
 
-The source HTML is a fragment. Run the build to add the full document wrapper, share metadata and favicon before hosting. The build copies JPG and MP4 assets next to the page. The generated page loads three.js and fonts from external services. Video playback uses native controls, supports inline mobile playback, and starts only when requested.
+The source HTML is a fragment. Run the build to add the full document wrapper, share metadata and favicon before hosting. The build copies JPG and MP4 assets next to the page. Video playback uses native controls, supports inline mobile playback, and starts only when requested.
 
 ## Build and preview
 
@@ -40,4 +40,4 @@ Deployments currently use Direct Upload; pushing to GitHub alone does not publis
 
 ## Motion and accessibility
 
-About uses portrait and text reveals, and Builds includes card reveals and pointer movement. These effects respect reduced-motion preferences. The Shorts cards are plain links with lazy-loaded YouTube thumbnails (no embedded players); "See all on YouTube" opens the ASMR Food playlist, so new uploads show there without code changes.
+The portrait orbit responds to pointer movement. Reduced motion disables the orbit interaction, rotating star, transitions and smooth scrolling. The theme toggle retains the existing dq-mode preference.
